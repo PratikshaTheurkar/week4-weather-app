@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/weather-icons.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Weather App</h1>
+
+    <div class="search">
+        <input type="text" id="searchInput" placeholder="Enter city name">
+        <button id="searchBtn">Search</button>
+        <button id="unitToggle">Switch to °F</button>
+    </div>
+
+    <div id="currentWeather"></div>
+    <div id="forecast" class="forecast-container"></div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/WeatherService.js"></script>
+<script src="js/WeatherUI.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

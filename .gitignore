@@ -1,0 +1,17 @@
+# Node / environment files
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build / cache folders (if added later)
+dist/
+build/

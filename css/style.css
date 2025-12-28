@@ -1,0 +1,52 @@
+body {
+    background: #e0f7fa;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.search input {
+    padding: 10px;
+    width: 60%;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.weather-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.weather-icon {
+    width: 80px;
+}
+
+.forecast-day {
+    background: #ffffffb3;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 6px;
+}
+.weather-icon img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+/* css/style.css */
+
+body {
+    background: url("../assets/images/background.jpg") no-repeat center center fixed;
+    background-size: cover; /* cover whole screen */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
